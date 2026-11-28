@@ -374,6 +374,20 @@ a:hover {
     order: 2;
   }
 }
+/* On phones the photo sits above the text, so centre the text under it.
+   Text-only chapters follow suit so the page reads consistently. */
+@media (max-width: 719px) {
+  .setting,
+  .chapter,
+  .prose {
+    text-align: center;
+  }
+  .setting p,
+  .chapter p,
+  .prose p {
+    margin-inline: auto;
+  }
+}
 .setting h2,
 .setting h3 {
   margin-bottom: 0.45em;
