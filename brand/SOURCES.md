@@ -35,3 +35,5 @@ Originals are kept in `brand/photos/` and `brand/pack/`. Canva templates for pos
 | `public/press/elle.svg` | ELLE wordmark from Wikimedia Commons (`Elle_logo.svg`), recoloured to #330428 |
 | `src/assets/canbrull/masia.jpg` | canbrull.com gallery |
 | `src/assets/canbrull/{kiln-masia,night-firing,unloading,studio-wheels,terrace}.jpg` | mkpotterystudio.com (hero, studio and Can Brull terrace images) |
+
+Can Brull and MK Pottery Studio are sister brands that co-host events with The Common Thread; their photos are used with their blessing.
