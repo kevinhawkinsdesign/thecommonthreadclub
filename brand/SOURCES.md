@@ -32,3 +32,4 @@ Originals are kept in `brand/photos/` and `brand/pack/`. Canva templates for pos
 | `src/assets/photos/can-brull.jpg` | canbrull.com gallery (`masia-invierno-2026-01.jpg`) |
 
 **Never use:** the candlelit Thanksgiving 2026 photo (guests look unhappy). Removed at the owner's request; the Thanksgiving card uses the Luma artwork.
+| `public/press/elle.svg` | ELLE wordmark from Wikimedia Commons (`Elle_logo.svg`), recoloured to #330428 |
