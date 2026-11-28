@@ -25,8 +25,10 @@ All sourced from the club's own channels on 27 November 2026. The brand pack (`b
 Originals are kept in `brand/photos/` and `brand/pack/`. Canva templates for posts and stories are linked in `brand/pack/Templates/Templates.txt`.
 | `src/assets/photos/kevin.jpg`, `src/assets/moments/*.jpg`, `src/assets/past/casino-2024.jpg` | Photos sent by the owner in chat, 27 November 2026 (originals in `brand/photos/2026-11/`) |
 | `src/assets/moments/{candlelit-dinner,papel-picado,tacos,friends}.jpg`, `src/assets/trips/*.jpg`, `public/video/a-toast.mp4` | Photos and video sent by the owner, 27 November 2026 (originals in `brand/photos/2026-11b/`; the toast video is cropped to remove a reposter's handle) |
-| `src/assets/moments/{chips,polaroids,arrivals,sommelier,candle-room}.jpg`, `src/assets/past/thanksgiving-2026.jpg` | Photos sent by the owner (originals in `brand/photos/2026-11c/`; Thanksgiving cropped above the story caption) |
+| `src/assets/moments/{chips,polaroids,arrivals,sommelier,candle-room}.jpg` | Photos sent by the owner (originals in `brand/photos/2026-11c/`) |
 | `src/assets/moments/{cello-room,chef,gallery-cello,guitar,kimono-toast,host-speaking,selfie}.jpg`, `src/assets/private/*.jpg` | Photos sent by the owner (originals in `brand/photos/2026-11d/`) |
 | `src/assets/archive/*.jpg` | Event covers from the Luma calendar (600px), via `scripts/sync-luma.py` |
 | `src/assets/photos/barcelona.jpg` | City photo sent by the owner (original in `brand/photos/2026-11e/`) |
 | `src/assets/photos/can-brull.jpg` | canbrull.com gallery (`masia-invierno-2026-01.jpg`) |
+
+**Never use:** the candlelit Thanksgiving 2026 photo (guests look unhappy). Removed at the owner's request; the Thanksgiving card uses the Luma artwork.

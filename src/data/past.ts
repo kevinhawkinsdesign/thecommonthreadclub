@@ -33,7 +33,7 @@ export const pastEvents: PastEvent[] = [
       es: 'Cinco platos de comida casera de Estados Unidos y Canadá: pavo asado, jamón glaseado, macarrones con queso, arándanos y tarta de calabaza casera, con cócteles toda la noche y alguna actuación entre plato y plato.', ca: 'Cinc plats de cuina casolana dels Estats Units i el Canadà: gall dindi rostit, pernil glacejat, macarrons amb formatge, nabius i pastís de carabassa casolà, amb còctels tota la nit i alguna actuació entre plat i plat.',
     },
     image: thanksgiving,
-    imageAlt: { en: 'Candles in wine bottles on a long table in an old industrial space', es: 'Velas en botellas de vino sobre una mesa larga en un antiguo espacio industrial', ca: 'Espelmes en ampolles de vi sobre una taula llarga en un antic espai industrial' },
+    imageAlt: { en: 'Event artwork: Feast Mode, give thanks', es: 'Cartel del evento: Feast Mode, give thanks', ca: 'Cartell de l’esdeveniment: Feast Mode, give thanks' },
     url: 'https://luma.com/thecommon-6hjp',
   },
   {
