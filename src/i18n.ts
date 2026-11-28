@@ -66,8 +66,8 @@ export const t = {
         'That’s what our guests tell us too: these nights help them breathe a little easier, laugh a little louder, and remember what it feels like to belong.',
       hostTitle: 'Your host',
       hostBody: [
-        'After moving to Barcelona from Amsterdam, Kevin Hawkins started hosting dinners to rebuild a sense of home and community.',
-        'What began around his own dinner table has grown into a social circle with pop-ups, wine tastings and more. Kevin is still the one hosting.',
+        'The Common Thread began in Amsterdam. When Kevin Hawkins moved to Barcelona, he found that first year hard: plenty of people, but few deep connections. That changed when he started hosting dinners again.',
+        'What started around his own table has grown into a social circle with pop-ups, wine tastings and more. Kevin is still the one hosting.',
       ],
       hostLink: 'Read the story',
       hostAlt: 'Kevin Hawkins smiling by a pool in a Barcelona courtyard',
@@ -133,19 +133,19 @@ export const t = {
     },
     about: {
       title: 'Our story',
-      lede: 'It started around one dinner table in Barcelona.',
+      lede: 'It started in Amsterdam, and found its home around a dinner table in Barcelona.',
       chapters: [
         {
           title: 'Welcome to TCT',
           body: [
-            'After moving to Barcelona following a breakup in Amsterdam, Kevin started hosting dinners as a way to rebuild his sense of home and community.',
-            'What began as intimate gatherings around his own dinner table has since grown into a social circle with pop-up events, wine tastings and more.',
+            'The Common Thread started in Amsterdam. After a breakup, Kevin moved to Barcelona and carried it with him, but that first year he struggled to make deep connections in a new city.',
+            'It changed when he started hosting dinners. What began as intimate gatherings around his own table has since grown into a social circle with pop-up events, wine tastings and more.',
           ],
         },
         {
           title: 'The science of simple',
           body: [
-            '“I wanted to build what I wish existed when I moved here,” Kevin says. “A space for people who aren’t just passing through.” He started The Common Thread as a hobby in July 2024, after a design career leading teams at Booking.com and Glovo and living in four countries.',
+            '“I wanted to build what I wish existed when I moved here,” Kevin says. “A space for people who aren’t just passing through.” The Barcelona dinners began as a hobby in July 2024, after a design career leading teams at Booking.com and Glovo and living in four countries.',
             'His mantra is the science of simple: no over-planning, no forced networking, just people, thoughtfully placed. “The simpler the structure, the more space there is for real connection.” Kevin still curates every guest list himself and works with some of the best chefs in the city.',
             '“Everyone comes from somewhere different. But by the end of the night, you always find some kind of common thread.”',
           ],
@@ -277,7 +277,7 @@ export const t = {
         'Es lo que nos dicen nuestros invitados: estas noches les ayudan a respirar un poco mejor, reír un poco más alto y recordar lo que se siente al pertenecer a algo.',
       hostTitle: 'Tu anfitrión',
       hostBody: [
-        'Al mudarse de Ámsterdam a Barcelona, Kevin Hawkins empezó a organizar cenas para reconstruir su sentido de hogar y de comunidad.',
+        'The Common Thread nació en Ámsterdam. Cuando Kevin Hawkins se mudó a Barcelona, el primer año fue difícil: mucha gente, pero pocas conexiones profundas. Eso cambió cuando volvió a organizar cenas.',
         'Lo que empezó alrededor de su propia mesa se ha convertido en un círculo social con pop-ups, catas de vino y mucho más. Kevin sigue siendo el anfitrión.',
       ],
       hostLink: 'Lee la historia',
@@ -344,19 +344,19 @@ export const t = {
     },
     about: {
       title: 'Nuestra historia',
-      lede: 'Todo empezó alrededor de una mesa en Barcelona.',
+      lede: 'Empezó en Ámsterdam y encontró su hogar alrededor de una mesa en Barcelona.',
       chapters: [
         {
           title: 'Bienvenido a TCT',
           body: [
-            'Después de mudarse a Barcelona tras una ruptura en Ámsterdam, Kevin empezó a organizar cenas como forma de reconstruir su sentido de hogar y de comunidad.',
-            'Lo que empezó como encuentros íntimos alrededor de su propia mesa se ha convertido en un círculo social con pop-ups, catas de vino y mucho más.',
+            'The Common Thread empezó en Ámsterdam. Tras una ruptura, Kevin se mudó a Barcelona y se lo trajo consigo, pero ese primer año le costó crear conexiones profundas en una ciudad nueva.',
+            'Todo cambió cuando empezó a organizar cenas. Lo que comenzó como encuentros íntimos alrededor de su propia mesa se ha convertido en un círculo social con pop-ups, catas de vino y mucho más.',
           ],
         },
         {
           title: 'La ciencia de lo simple',
           body: [
-            '«Quería crear lo que me habría gustado encontrar al llegar», dice Kevin. «Un espacio para quienes no están solo de paso». Empezó The Common Thread como afición en julio de 2024, después de una carrera en diseño liderando equipos en Booking.com y Glovo y de vivir en cuatro países.',
+            '«Quería crear lo que me habría gustado encontrar al llegar», dice Kevin. «Un espacio para quienes no están solo de paso». Las cenas de Barcelona empezaron como afición en julio de 2024, después de una carrera en diseño liderando equipos en Booking.com y Glovo y de vivir en cuatro países.',
             'Su lema es la ciencia de lo simple: nada de planificar en exceso ni de networking forzado, solo personas sentadas con intención. «Cuanto más simple es la estructura, más espacio queda para la conexión real». Kevin sigue eligiendo cada lista de invitados y trabaja con algunos de los mejores chefs de la ciudad.',
             '«Cada uno viene de un sitio distinto. Pero al final de la noche, siempre encuentras algún hilo en común».',
           ],
@@ -488,7 +488,7 @@ export const t = {
         'És el que ens diuen els nostres convidats: aquestes nits els ajuden a respirar una mica millor, riure una mica més fort i recordar què vol dir sentir que formes part d’alguna cosa.',
       hostTitle: 'El teu amfitrió',
       hostBody: [
-        'En mudar-se d’Amsterdam a Barcelona, en Kevin Hawkins va començar a organitzar sopars per reconstruir el seu sentit de llar i de comunitat.',
+        'The Common Thread va néixer a Amsterdam. Quan en Kevin Hawkins es va mudar a Barcelona, el primer any va ser difícil: molta gent, però poques connexions profundes. Això va canviar quan va tornar a organitzar sopars.',
         'El que va començar al voltant de la seva pròpia taula s’ha convertit en un cercle social amb pop-ups, tastos de vi i molt més. En Kevin continua sent l’amfitrió.',
       ],
       hostLink: 'Llegeix la història',
@@ -555,19 +555,19 @@ export const t = {
     },
     about: {
       title: 'La nostra història',
-      lede: 'Tot va començar al voltant d’una taula a Barcelona.',
+      lede: 'Va començar a Amsterdam i va trobar la seva llar al voltant d’una taula a Barcelona.',
       chapters: [
         {
           title: 'Benvingut a TCT',
           body: [
-            'Després de mudar-se a Barcelona arran d’una ruptura a Amsterdam, en Kevin va començar a organitzar sopars com a manera de reconstruir el seu sentit de llar i de comunitat.',
-            'El que va començar com a trobades íntimes al voltant de la seva pròpia taula s’ha convertit en un cercle social amb pop-ups, tastos de vi i molt més.',
+            'The Common Thread va començar a Amsterdam. Després d’una ruptura, en Kevin es va mudar a Barcelona i se’l va endur, però aquell primer any li va costar crear connexions profundes en una ciutat nova.',
+            'Tot va canviar quan va començar a organitzar sopars. El que va néixer com a trobades íntimes al voltant de la seva pròpia taula s’ha convertit en un cercle social amb pop-ups, tastos de vi i molt més.',
           ],
         },
         {
           title: 'La ciència del que és simple',
           body: [
-            '«Volia crear el que m’hauria agradat trobar quan vaig arribar», diu en Kevin. «Un espai per a la gent que no hi és només de pas». Va començar The Common Thread com a afició el juliol de 2024, després d’una carrera en disseny liderant equips a Booking.com i Glovo i de viure a quatre països.',
+            '«Volia crear el que m’hauria agradat trobar quan vaig arribar», diu en Kevin. «Un espai per a la gent que no hi és només de pas». Els sopars de Barcelona van començar com a afició el juliol de 2024, després d’una carrera en disseny liderant equips a Booking.com i Glovo i de viure a quatre països.',
             'El seu lema és la ciència del que és simple: res de planificar en excés ni de networking forçat, només persones assegudes amb intenció. «Com més simple és l’estructura, més espai queda per a la connexió real». En Kevin continua triant cada llista de convidats i treballa amb alguns dels millors xefs de la ciutat.',
             '«Cadascú ve d’un lloc diferent. Però al final de la nit, sempre trobes algun fil en comú».',
           ],

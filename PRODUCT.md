@@ -23,7 +23,7 @@ The Common Thread is a Barcelona supper club and events company: supper clubs, w
 
 ## Positioning
 
-- **Personally hosted.** Founder Kevin Hawkins hosts. It started as dinners at his own table after he moved to Barcelona from Amsterdam, and it still carries a host's personal hospitality rather than a platform's matching algorithm (contrast Timeleft, Eatwith).
+- **Personally hosted.** Founder Kevin Hawkins hosts. It began in Amsterdam; after moving to Barcelona Kevin struggled to make deep connections that first year, and it took root again when he started hosting dinners at his own table, and it still carries a host's personal hospitality rather than a platform's matching algorithm (contrast Timeleft, Eatwith).
 - **Serious about food and wine.** The cooking and the pours are a reason to come in their own right, not a pretext for a mixer.
 
 ## Operating Context
