@@ -33,3 +33,5 @@ Originals are kept in `brand/photos/` and `brand/pack/`. Canva templates for pos
 
 **Never use:** the candlelit Thanksgiving 2026 photo (guests look unhappy). Removed at the owner's request; the Thanksgiving card uses the Luma artwork.
 | `public/press/elle.svg` | ELLE wordmark from Wikimedia Commons (`Elle_logo.svg`), recoloured to #330428 |
+| `src/assets/canbrull/masia.jpg` | canbrull.com gallery |
+| `src/assets/canbrull/{kiln-masia,night-firing,unloading,studio-wheels,terrace}.jpg` | mkpotterystudio.com (hero, studio and Can Brull terrace images) |
