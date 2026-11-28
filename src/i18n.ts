@@ -238,7 +238,7 @@ export const t = {
   },
   es: {
     locale: 'es-ES',
-    nav: { events: 'Calendario', about: 'Sobre nosotros', canbrull: 'Can Brull', private: 'Recuerdos', book: 'Reserva tu sitio', follow: 'Únete a la mesa' },
+    nav: { events: 'Calendario', about: 'Nosotros', canbrull: 'Can Brull', private: 'Recuerdos', book: 'Reserva tu sitio', follow: 'Únete a la mesa' },
     langSwitch: 'English',
     skip: 'Ir al contenido',
     tagline: 'Mitad cena entre amigos, mitad speakeasy, 100% diversión.',
@@ -456,7 +456,7 @@ export const t = {
   },
   ca: {
     locale: 'ca-ES',
-    nav: { events: 'Calendari', about: 'Sobre nosaltres', canbrull: 'Can Brull', private: 'Records', book: 'Reserva el teu lloc', follow: 'Uneix-te a la taula' },
+    nav: { events: 'Calendari', about: 'Nosaltres', canbrull: 'Can Brull', private: 'Records', book: 'Reserva el teu lloc', follow: 'Uneix-te a la taula' },
     langSwitch: 'Català',
     skip: 'Vés al contingut',
     tagline: 'Meitat sopar entre amics, meitat speakeasy, 100% diversió.',

@@ -69,6 +69,19 @@ const label = { en: 'Language', es: 'Idioma', ca: 'Idioma' }[lang];
     list-style: none;
     transition: border-color 0.2s var(--ease);
   }
+  @media (max-width: 760px) {
+    summary {
+      min-height: 30px;
+      padding: 0 7px;
+      gap: 4px;
+      font-size: 0.66rem;
+      letter-spacing: 0.06em;
+    }
+    .lang__icon {
+      width: 15px;
+      height: 15px;
+    }
+  }
   summary::-webkit-details-marker {
     display: none;
   }
