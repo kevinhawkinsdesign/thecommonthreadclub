@@ -22,10 +22,11 @@ const hasNext = Boolean(upcomingEvent(lang));
   <Room tone="aubergine" part="head" class="center">
     <h1 class="title boil">{e.title}</h1>
     <p class="intro">{e.intro}</p>
-    {/* With no event set, the place card invites people to follow on Luma;
-        with one, it shows the date and the full Luma calendar sits below. */}
-    <PlaceCard lang={lang} />
-    {hasNext && <div class="embed"><LumaEvents /></div>}
+    {/* With an event set, its place card leads and the Luma calendar sits
+        below at full height; with none, a shorter embed shows Luma's own
+        "no upcoming events" message. */}
+    {hasNext && <PlaceCard lang={lang} />}
+    <div class="embed"><LumaEvents tall={hasNext} /></div>
   </Room>
 
 
