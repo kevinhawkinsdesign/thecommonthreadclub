@@ -1,9 +1,8 @@
 ---
-import Arrow from './Arrow.astro';
 import Logo from './Logo.astro';
 import LangMenu from './LangMenu.astro';
 import { t, type Lang } from '../i18n';
-import { bookingHref, href, upcomingEvent } from '../lib';
+import { href } from '../lib';
 
 interface Props {
   lang: Lang;
@@ -36,9 +35,6 @@ const links = [
       }
       <li>
         <LangMenu lang={lang} />
-      </li>
-      <li>
-        <a class="btn header__book" href={bookingHref(lang)}>{upcomingEvent(lang) ? c.nav.book : c.nav.follow} <Arrow /></a>
       </li>
     </ul>
   </nav>
@@ -83,15 +79,6 @@ const links = [
   nav a[aria-current='page'] {
     color: var(--cream);
     border-bottom-color: var(--marigold);
-  }
-  .header__book {
-    min-height: 40px;
-    padding: 0.55em 1.2em;
-  }
-  .header__book:hover {
-    background: var(--cream);
-    border-color: var(--cream);
-    color: var(--aubergine);
   }
   @media (max-width: 760px) {
     .header {
