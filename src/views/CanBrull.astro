@@ -1,0 +1,102 @@
+---
+import Base from '../layouts/Base.astro';
+import Room from '../components/Room.astro';
+import Arch from '../components/Arch.astro';
+import Offer from '../components/Offer.astro';
+import ArchiveList from '../components/ArchiveList.astro';
+import Arrow from '../components/Arrow.astro';
+import archive from '../data/archive.json';
+import { contact, luma } from '../config';
+import { t, type Lang } from '../i18n';
+import masia from '../assets/photos/can-brull.jpg';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const c = t[lang].canbrull;
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Madrid' });
+const hasPast = archive.events.some((e) => e.place.includes('Can Brull') && e.date < today);
+---
+
+<Base lang={lang} title={c.title} description={c.description}>
+  <Room tone="aubergine" part="head">
+    <div class="setting setting--flip">
+      <Arch src={masia} alt={c.photoAlt} position="60% 50%" />
+      <div>
+        <h1 class="title boil">{c.title}</h1>
+        <p class="lede">{c.lede}</p>
+      </div>
+    </div>
+  </Room>
+
+  <Room tone="olive">
+    <div class="stack prose">
+      <h2>{c.placeTitle}</h2>
+      {c.place.map((p) => <p>{p}</p>)}
+    </div>
+  </Room>
+
+  <Room tone="marigold">
+    <h2 class="center section-title">{c.doTitle}</h2>
+    <div class="offers">
+      {c.do.map((o) => <Offer icon={o.icon} name={o.name} body={o.body} />)}
+    </div>
+  </Room>
+
+  {
+    hasPast && (
+      <Room tone="sand">
+        <h2 class="center section-title">{c.pastTitle}</h2>
+        <ArchiveList lang={lang} place="Can Brull" />
+      </Room>
+    )
+  }
+
+  <Room tone="rust" part="foot" class="center">
+    <h2>{c.nextTitle}</h2>
+    <p class="next">{c.nextBody}</p>
+    <p class="actions">
+      <a class="btn" href={luma.calendarUrl}>{t[lang].card.noneCta} <Arrow /></a>
+      {contact.instagram && <a class="btn btn--quiet" href={contact.instagram}>Instagram</a>}
+    </p>
+    <p class="more"><a class="link" href="https://canbrull.com/">{c.more} ↗</a></p>
+  </Room>
+</Base>
+
+<style>
+  .title {
+    font-size: clamp(3rem, 8vw, 5rem);
+    text-transform: uppercase;
+    margin-bottom: 0.3em;
+  }
+  .lede {
+    max-width: 24ch;
+  }
+  .prose {
+    max-width: 62ch;
+    margin-inline: auto;
+  }
+  .section-title {
+    margin-bottom: 1em;
+  }
+  .offers {
+    display: grid;
+    gap: 40px 32px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  }
+  .next {
+    margin: 1rem auto 1.8rem;
+    color: var(--ink-soft);
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: none;
+  }
+  .more {
+    margin: 1.6rem auto 0;
+  }
+</style>
