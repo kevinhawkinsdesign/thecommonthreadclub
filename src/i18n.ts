@@ -165,7 +165,7 @@ export const t = {
           ],
         },
         {
-          title: 'Recipes from home',
+          title: 'Traditions at scale',
           body: [
             'Kevin’s family is Liberian, Filipina and US American, and each side has its own way of gathering around food: the dishes everyone knows by heart, and the rituals that make a meal shared rather than simply served.',
             'He’s grateful to carry those recipes and traditions with him. They shape how we curate and plan every event, from what ends up on the table to how people come together around it.',
@@ -395,7 +395,7 @@ export const t = {
           ],
         },
         {
-          title: 'Recetas de casa',
+          title: 'Tradiciones a gran escala',
           body: [
             'La familia de Kevin es liberiana, filipina y estadounidense, y cada parte tiene su propia manera de reunirse alrededor de la comida: los platos que todos se saben de memoria y los rituales que hacen que una comida se comparta, no solo se sirva.',
             'Se siente afortunado de llevar consigo esas recetas y tradiciones. Guían cómo seleccionamos y planificamos cada evento, desde lo que llega a la mesa hasta cómo se reúne la gente a su alrededor.',
@@ -625,7 +625,7 @@ export const t = {
           ],
         },
         {
-          title: 'Receptes de casa',
+          title: 'Tradicions a gran escala',
           body: [
             'La família d’en Kevin és liberiana, filipina i estatunidenca, i cada part té la seva pròpia manera de reunir-se al voltant del menjar: els plats que tothom se sap de memòria i els rituals que fan que un àpat es comparteixi, no només se serveixi.',
             'Se sent afortunat de portar amb ell aquestes receptes i tradicions. Guien com seleccionem i planifiquem cada esdeveniment, des del que arriba a la taula fins a com s’hi reuneix la gent al voltant.',
