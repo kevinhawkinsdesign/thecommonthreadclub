@@ -8,7 +8,14 @@ import Arrow from '../components/Arrow.astro';
 import archive from '../data/archive.json';
 import { contact, luma } from '../config';
 import { t, type Lang } from '../i18n';
-import masia from '../assets/photos/can-brull.jpg';
+import { links, upcomingWorkshops } from '../data/canbrull';
+import { formatDate } from '../lib';
+import masia from '../assets/canbrull/masia.jpg';
+import kilnMasia from '../assets/canbrull/kiln-masia.jpg';
+import terrace from '../assets/canbrull/terrace.jpg';
+import wheels from '../assets/canbrull/studio-wheels.jpg';
+import nightFiring from '../assets/canbrull/night-firing.jpg';
+import unloading from '../assets/canbrull/unloading.jpg';
 
 interface Props {
   lang: Lang;
@@ -16,13 +23,27 @@ interface Props {
 const { lang } = Astro.props;
 const c = t[lang].canbrull;
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Madrid' });
+const photos = [
+  { src: masia, position: '60% 50%' },
+  { src: kilnMasia, position: '45% 55%' },
+  { src: terrace, position: '40% 60%' },
+  { src: wheels, position: '50% 50%' },
+  { src: nightFiring, position: '50% 55%' },
+  { src: unloading, position: '50% 50%' },
+].map((p, i) => ({ ...p, alt: c.photoAlts[i] }));
+const workshops = upcomingWorkshops();
+const range = (s: string, e: string) => {
+  const sameMonth = s.slice(0, 7) === e.slice(0, 7);
+  const first = formatDate(s, lang, sameMonth ? { day: 'numeric' } : { day: 'numeric', month: 'short' });
+  return `${first}–${formatDate(e, lang, { day: 'numeric', month: 'short', year: 'numeric' })}`;
+};
 const hasPast = archive.events.some((e) => e.place.includes('Can Brull') && e.date < today);
 ---
 
 <Base lang={lang} title={c.title} description={c.description}>
   <Room tone="aubergine" part="head">
     <div class="setting setting--flip">
-      <Arch src={masia} alt={c.photoAlt} position="60% 50%" />
+      <Arch slides={photos} />
       <div>
         <h1 class="title boil">{c.title}</h1>
         <p class="lede">{c.lede}</p>
@@ -30,7 +51,7 @@ const hasPast = archive.events.some((e) => e.place.includes('Can Brull') && e.da
     </div>
   </Room>
 
-  <Room tone="olive">
+  <Room tone="sand">
     <div class="stack prose">
       <h2>{c.placeTitle}</h2>
       {c.place.map((p) => <p>{p}</p>)}
@@ -44,9 +65,35 @@ const hasPast = archive.events.some((e) => e.place.includes('Can Brull') && e.da
     </div>
   </Room>
 
+  <Room tone="olive">
+    <div class="center">
+      <h2 class="section-title">{c.workshopsTitle}</h2>
+      <p class="workshops__intro">{c.workshopsBody}</p>
+    </div>
+    {
+      workshops.length > 0 && (
+        <ul class="workshops">
+          {workshops.map((w) => (
+            <li>
+              <a href={links.mkWorkshops}>
+                <span class="caps workshops__date">{range(w.start, w.end)}</span>
+                <span class="workshops__title">{w.title[lang]}</span>
+                <span class="workshops__note">{w.note[lang]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+    <p class="actions">
+      <a class="btn" href={links.mkWorkshops}>{c.workshopsCta} ↗</a>
+      <a class="btn btn--quiet" href={links.canbrullAgenda}>{c.agendaCta} ↗</a>
+    </p>
+  </Room>
+
   {
     hasPast && (
-      <Room tone="sand">
+      <Room tone="aubergine">
         <h2 class="center section-title">{c.pastTitle}</h2>
         <ArchiveList lang={lang} place="Can Brull" />
       </Room>
@@ -84,6 +131,45 @@ const hasPast = archive.events.some((e) => e.place.includes('Can Brull') && e.da
     display: grid;
     gap: 40px 32px;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  }
+  .workshops__intro {
+    margin: 0 auto 2rem;
+    color: var(--ink-soft);
+  }
+  .workshops {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    margin: 0 0 2rem;
+    padding: 0;
+    list-style: none;
+  }
+  .workshops a {
+    display: grid;
+    gap: 4px;
+    height: 100%;
+    padding: 16px 18px;
+    background: var(--cream);
+    color: var(--aubergine);
+    text-decoration: none;
+    box-shadow: 0 10px 22px -18px rgb(51 4 40 / 0.55);
+    transition: transform 0.3s var(--ease);
+  }
+  .workshops a:hover {
+    transform: translateY(-2px);
+  }
+  .workshops__date {
+    color: var(--rust);
+    font-size: 0.7rem;
+  }
+  .workshops__title {
+    font-family: var(--display);
+    font-size: 1.2rem;
+    line-height: 1.2;
+  }
+  .workshops__note {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
   }
   .next {
     margin: 1rem auto 1.8rem;
