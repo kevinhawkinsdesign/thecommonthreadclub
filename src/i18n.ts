@@ -20,7 +20,7 @@ export type RouteKey = keyof typeof routes;
 export const t = {
   en: {
     locale: 'en-GB',
-    nav: { events: 'Calendar', about: 'Our story', canbrull: 'Can Brull', private: 'Memories', book: 'Take a seat', follow: 'Join the table' },
+    nav: { events: 'Calendar', about: 'About', canbrull: 'Can Brull', private: 'Memories', book: 'Take a seat', follow: 'Join the table' },
     langSwitch: 'Español',
     skip: 'Skip to content',
     tagline: 'Half dinner party, half speakeasy, 100% fun.',
@@ -132,7 +132,7 @@ export const t = {
       ],
     },
     about: {
-      title: 'Our story',
+      title: 'About',
       lede: 'It started in Amsterdam, and found its home around a dinner table in Barcelona.',
       chapters: [
         {
@@ -238,7 +238,7 @@ export const t = {
   },
   es: {
     locale: 'es-ES',
-    nav: { events: 'Calendario', about: 'Nuestra historia', canbrull: 'Can Brull', private: 'Recuerdos', book: 'Reserva tu sitio', follow: 'Únete a la mesa' },
+    nav: { events: 'Calendario', about: 'Sobre nosotros', canbrull: 'Can Brull', private: 'Recuerdos', book: 'Reserva tu sitio', follow: 'Únete a la mesa' },
     langSwitch: 'English',
     skip: 'Ir al contenido',
     tagline: 'Mitad cena entre amigos, mitad speakeasy, 100% diversión.',
@@ -350,7 +350,7 @@ export const t = {
       ],
     },
     about: {
-      title: 'Nuestra historia',
+      title: 'Sobre nosotros',
       lede: 'Empezó en Ámsterdam y encontró su hogar alrededor de una mesa en Barcelona.',
       chapters: [
         {
@@ -456,7 +456,7 @@ export const t = {
   },
   ca: {
     locale: 'ca-ES',
-    nav: { events: 'Calendari', about: 'La nostra història', canbrull: 'Can Brull', private: 'Records', book: 'Reserva el teu lloc', follow: 'Uneix-te a la taula' },
+    nav: { events: 'Calendari', about: 'Sobre nosaltres', canbrull: 'Can Brull', private: 'Records', book: 'Reserva el teu lloc', follow: 'Uneix-te a la taula' },
     langSwitch: 'Català',
     skip: 'Vés al contingut',
     tagline: 'Meitat sopar entre amics, meitat speakeasy, 100% diversió.',
@@ -568,7 +568,7 @@ export const t = {
       ],
     },
     about: {
-      title: 'La nostra història',
+      title: 'Sobre nosaltres',
       lede: 'Va començar a Amsterdam i va trobar la seva llar al voltant d’una taula a Barcelona.',
       chapters: [
         {
