@@ -13,13 +13,14 @@ export const routes = {
   events: { en: 'calendar/', es: 'es/calendario/', ca: 'ca/calendari/' },
   about: { en: 'about/', es: 'es/nosotros/', ca: 'ca/nosaltres/' },
   private: { en: 'memories/', es: 'es/recuerdos/', ca: 'ca/records/' },
+  canbrull: { en: 'can-brull/', es: 'es/can-brull/', ca: 'ca/can-brull/' },
 } as const;
 export type RouteKey = keyof typeof routes;
 
 export const t = {
   en: {
     locale: 'en-GB',
-    nav: { events: 'Calendar', about: 'Our story', private: 'Memories', book: 'Take a seat', follow: 'Join the table' },
+    nav: { events: 'Calendar', about: 'Our story', canbrull: 'Can Brull', private: 'Memories', book: 'Take a seat', follow: 'Join the table' },
     langSwitch: 'Español',
     skip: 'Skip to content',
     tagline: 'Half dinner party, half speakeasy, 100% fun.',
@@ -186,6 +187,27 @@ export const t = {
       ],
       cta: 'Join the table',
     },
+    canbrull: {
+      title: 'Can Brull',
+      lede: 'Nature escapes in the Montseny, an hour from Barcelona.',
+      description: 'The Common Thread nature escapes at Can Brull, a 16th-century masia in the Montseny natural park, an hour from Barcelona.',
+      photoAlt: 'The stone masia at Can Brull in winter',
+      placeTitle: 'The place',
+      place: [
+        'Can Brull is a 16th-century masia on 75 hectares of forest and farmland in the Montseny natural park, near El Brull. The gate pillars still carry the farm’s old name in wrought iron: Can Bruy.',
+        'It’s a working farm and a place where people learn by doing. For a day, the table leaves the city and comes here.',
+      ],
+      doTitle: 'Land, fire, food and craft',
+      do: [
+        { icon: 'home', name: 'The farm', body: 'Never-tilled beds, an edible forest, orchards and a greenhouse.' },
+        { icon: 'dinners', name: 'The fire kitchen', body: 'A kitchen built around the grill, the fogón and the bread oven, with ferments from each harvest.' },
+        { icon: 'workshops', name: 'The pottery', body: 'MK Pottery Studio and Kujiragama, its wood-fired anagama kiln.' },
+      ],
+      pastTitle: 'Escapes so far',
+      nextTitle: 'The next escape',
+      nextBody: 'Dates go up on Luma first. Follow the calendar and you’ll hear as soon as the next one is set.',
+      more: 'More about Can Brull',
+    },
     memories: {
       title: 'Memories',
       lede: 'Nights we’ve shared around the table, and a few away from it.',
@@ -210,7 +232,7 @@ export const t = {
   },
   es: {
     locale: 'es-ES',
-    nav: { events: 'Calendario', about: 'Nuestra historia', private: 'Recuerdos', book: 'Reserva tu sitio', follow: 'Únete a la mesa' },
+    nav: { events: 'Calendario', about: 'Nuestra historia', canbrull: 'Can Brull', private: 'Recuerdos', book: 'Reserva tu sitio', follow: 'Únete a la mesa' },
     langSwitch: 'English',
     skip: 'Ir al contenido',
     tagline: 'Mitad cena entre amigos, mitad speakeasy, 100% diversión.',
@@ -377,6 +399,27 @@ export const t = {
       ],
       cta: 'Únete a la mesa',
     },
+    canbrull: {
+      title: 'Can Brull',
+      lede: 'Escapadas a la naturaleza en el Montseny, a una hora de Barcelona.',
+      description: 'Las escapadas a la naturaleza de The Common Thread en Can Brull, una masía del siglo XVI en el parque natural del Montseny, a una hora de Barcelona.',
+      photoAlt: 'La masía de piedra de Can Brull en invierno',
+      placeTitle: 'El lugar',
+      place: [
+        'Can Brull es una masía del siglo XVI con 75 hectáreas de bosque y tierras de cultivo en el parque natural del Montseny, cerca de El Brull. Los pilares de la entrada aún llevan el antiguo nombre de la finca en hierro forjado: Can Bruy.',
+        'Es una granja en funcionamiento y un lugar donde se aprende haciendo. Por un día, la mesa sale de la ciudad y viene aquí.',
+      ],
+      doTitle: 'Tierra, fuego, comida y artesanía',
+      do: [
+        { icon: 'home', name: 'La granja', body: 'Bancales sin labrar, un bosque comestible, frutales y un invernadero.' },
+        { icon: 'dinners', name: 'La cocina de fuego', body: 'Una cocina en torno a la parrilla, el fogón y el horno de pan, con fermentos de cada cosecha.' },
+        { icon: 'workshops', name: 'La cerámica', body: 'MK Pottery Studio y Kujiragama, su horno anagama de leña.' },
+      ],
+      pastTitle: 'Escapadas hasta ahora',
+      nextTitle: 'La próxima escapada',
+      nextBody: 'Las fechas salen primero en Luma. Sigue el calendario y te enterarás en cuanto se fije la próxima.',
+      more: 'Más sobre Can Brull',
+    },
     memories: {
       title: 'Recuerdos',
       lede: 'Noches compartidas alrededor de la mesa, y alguna lejos de ella.',
@@ -401,7 +444,7 @@ export const t = {
   },
   ca: {
     locale: 'ca-ES',
-    nav: { events: 'Calendari', about: 'La nostra història', private: 'Records', book: 'Reserva el teu lloc', follow: 'Uneix-te a la taula' },
+    nav: { events: 'Calendari', about: 'La nostra història', canbrull: 'Can Brull', private: 'Records', book: 'Reserva el teu lloc', follow: 'Uneix-te a la taula' },
     langSwitch: 'Català',
     skip: 'Vés al contingut',
     tagline: 'Meitat sopar entre amics, meitat speakeasy, 100% diversió.',
@@ -567,6 +610,27 @@ export const t = {
         'Gent sopant en una terrassa il·luminada en un carrer empedrat de Barcelona al capvespre',
       ],
       cta: 'Uneix-te a la taula',
+    },
+    canbrull: {
+      title: 'Can Brull',
+      lede: 'Escapades a la natura al Montseny, a una hora de Barcelona.',
+      description: 'Les escapades a la natura de The Common Thread a Can Brull, una masia del segle XVI al parc natural del Montseny, a una hora de Barcelona.',
+      photoAlt: 'La masia de pedra de Can Brull a l’hivern',
+      placeTitle: 'El lloc',
+      place: [
+        'Can Brull és una masia del segle XVI amb 75 hectàrees de bosc i conreus al parc natural del Montseny, prop del Brull. Els pilars de l’entrada encara porten l’antic nom de la finca en ferro forjat: Can Bruy.',
+        'És una granja en funcionament i un lloc on s’aprèn fent. Per un dia, la taula surt de la ciutat i ve aquí.',
+      ],
+      doTitle: 'Terra, foc, menjar i ofici',
+      do: [
+        { icon: 'home', name: 'La granja', body: 'Bancals sense llaurar, un bosc comestible, fruiters i un hivernacle.' },
+        { icon: 'dinners', name: 'La cuina de foc', body: 'Una cuina al voltant de la graella, el fogó i el forn de pa, amb fermentats de cada collita.' },
+        { icon: 'workshops', name: 'La ceràmica', body: 'MK Pottery Studio i Kujiragama, el seu forn anagama de llenya.' },
+      ],
+      pastTitle: 'Escapades fins ara',
+      nextTitle: 'La propera escapada',
+      nextBody: 'Les dates surten primer a Luma. Segueix el calendari i te n’assabentaràs tan bon punt es fixi la propera.',
+      more: 'Més sobre Can Brull',
     },
     memories: {
       title: 'Records',

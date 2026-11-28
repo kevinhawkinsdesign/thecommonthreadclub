@@ -11,8 +11,9 @@ import { formatDate } from '../lib';
 
 interface Props {
   lang: Lang;
+  place?: string; // only events whose place contains this
 }
-const { lang } = Astro.props;
+const { lang, place } = Astro.props;
 const c = t[lang].events;
 const covers = import.meta.glob<{ default: ImageMetadata }>('../assets/archive/*.jpg', { eager: true });
 const cover = (slug: string | null) => (slug ? covers[`../assets/archive/${slug}.jpg`]?.default : undefined);
@@ -32,7 +33,7 @@ const events: Row[] = [
     with: e.with ?? null, url: e.url, img: e.image,
   })),
 ]
-  .filter((e) => e.date < today)
+  .filter((e) => e.date < today && (!place || e.place.includes(place)))
   .sort((a, b) => b.date.localeCompare(a.date));
 const years = [...new Set(events.map((e) => e.date.slice(0, 4)))];
 const kinds = archive.kinds as Record<string, [string, string, string]>;
