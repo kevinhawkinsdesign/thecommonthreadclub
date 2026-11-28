@@ -165,6 +165,13 @@ export const t = {
           ],
         },
         {
+          title: 'Recipes from home',
+          body: [
+            'Kevin’s family is Liberian, Filipina and US American, and each side has its own way of gathering around food: the dishes everyone knows by heart, and the rituals that make a meal shared rather than simply served.',
+            'He’s grateful to carry those recipes and traditions with him. They shape how we curate and plan every event, from what ends up on the table to how people come together around it.',
+          ],
+        },
+        {
           title: 'Intimate, not exclusive',
           body: [
             'Beyond the dinners there’s a deeper aim: inclusion and equity. A solo traveller should feel instantly welcome. A queer couple should feel not just safe but celebrated. Locals and newcomers should sit across from each other as equals.',
@@ -376,6 +383,13 @@ export const t = {
           ],
         },
         {
+          title: 'Recetas de casa',
+          body: [
+            'La familia de Kevin es liberiana, filipina y estadounidense, y cada parte tiene su propia manera de reunirse alrededor de la comida: los platos que todos se saben de memoria y los rituales que hacen que una comida se comparta, no solo se sirva.',
+            'Se siente afortunado de llevar consigo esas recetas y tradiciones. Guían cómo seleccionamos y planificamos cada evento, desde lo que llega a la mesa hasta cómo se reúne la gente a su alrededor.',
+          ],
+        },
+        {
           title: 'Íntimo, no exclusivo',
           body: [
             'Más allá de las cenas hay un propósito más profundo: la inclusión y la equidad. Quien viaja por libre debe sentirse bienvenido desde el primer momento. Una pareja queer debe sentirse no solo segura, sino celebrada. Gente de aquí y recién llegados deben sentarse frente a frente como iguales.',
@@ -584,6 +598,13 @@ export const t = {
           body: [
             'Parlem molt de connexió, però a la pràctica costa de trobar, sobretot a Barcelona, una ciutat tan espectacular com de pas. Hi ha alguna cosa sagrada a seure amb altres persones sense cap altre pla que gaudir, ser-hi i compartir.',
             'Per això dissenyem cada esdeveniment amb cura. Això vol dir més que plats bonics i vins naturals: vol dir un espai inclusiu, relaxat, càlid i segur, tant si vens sol com si portes algú.',
+          ],
+        },
+        {
+          title: 'Receptes de casa',
+          body: [
+            'La família d’en Kevin és liberiana, filipina i estatunidenca, i cada part té la seva pròpia manera de reunir-se al voltant del menjar: els plats que tothom se sap de memòria i els rituals que fan que un àpat es comparteixi, no només se serveixi.',
+            'Se sent afortunat de portar amb ell aquestes receptes i tradicions. Guien com seleccionem i planifiquem cada esdeveniment, des del que arriba a la taula fins a com s’hi reuneix la gent al voltant.',
           ],
         },
         {
