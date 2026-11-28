@@ -31,7 +31,13 @@ const toast = t[lang].home.moments.toast;
   {
     poster && (
       <figure style={tilt(items.length)} class="moments__video">
-        <video src={url('video/a-toast.mp4')} poster={poster.src} muted loop playsinline autoplay preload="none" aria-label={toast} />
+        <div class="moments__frame">
+          <video src={url('video/a-toast.mp4')} poster={poster.src} muted loop playsinline autoplay preload="auto" aria-label={toast} />
+          <button class="moments__toggle" type="button" data-play={t[lang].home.reelPlay} data-pause={t[lang].home.reelPause} aria-label={t[lang].home.reelPause}>
+            <svg viewBox="0 0 20 20" aria-hidden="true" class="i-play"><path d="M6 4.5v11l9-5.5z" fill="currentColor" /></svg>
+            <svg viewBox="0 0 20 20" aria-hidden="true" class="i-pause"><path d="M6 4h3v12H6zM11 4h3v12h-3z" fill="currentColor" /></svg>
+          </button>
+        </div>
         <figcaption>{toast}</figcaption>
       </figure>
     )
@@ -74,9 +80,6 @@ const toast = t[lang].home.moments.toast;
     figure:hover {
       transform: none;
     }
-    .moments__video {
-      display: none;
-    }
   }
   figure :global(img) {
     display: block;
@@ -90,4 +93,49 @@ const toast = t[lang].home.moments.toast;
     color: var(--ink-soft);
     text-align: center;
   }
+  .moments__frame {
+    position: relative;
+  }
+  .moments__toggle {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: rgb(255 252 245 / 0.92);
+    color: var(--aubergine);
+    cursor: pointer;
+  }
+  .moments__toggle svg {
+    width: 16px;
+    height: 16px;
+  }
+  .moments__toggle .i-play,
+  .moments__video.is-paused .i-pause {
+    display: none;
+  }
+  .moments__video.is-paused .i-play {
+    display: block;
+  }
 </style>
+
+<script>
+  for (const fig of document.querySelectorAll<HTMLElement>('.moments__video')) {
+    const video = fig.querySelector('video')!;
+    const btn = fig.querySelector<HTMLButtonElement>('.moments__toggle')!;
+    const sync = () => {
+      fig.classList.toggle('is-paused', video.paused);
+      btn.setAttribute('aria-label', video.paused ? btn.dataset.play! : btn.dataset.pause!);
+    };
+    btn.addEventListener('click', () => (video.paused ? video.play() : video.pause()));
+    video.addEventListener('play', sync);
+    video.addEventListener('pause', sync);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) video.pause();
+    else video.play().catch(() => {});
+    sync();
+  }
+</script>
