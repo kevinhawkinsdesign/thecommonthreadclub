@@ -84,9 +84,19 @@ const links = [
     .header {
       justify-content: center;
     }
+    /* One line on phones: tighter tracking and gaps, no wrapping. */
+    nav {
+      width: 100%;
+    }
     ul {
       justify-content: center;
-      gap: 4px 18px;
+      flex-wrap: nowrap;
+      gap: clamp(8px, 2.6vw, 16px);
+    }
+    nav a:not(.btn) {
+      font-size: clamp(0.62rem, 2.9vw, 0.72rem);
+      letter-spacing: 0.06em;
+      white-space: nowrap;
     }
   }
 </style>
