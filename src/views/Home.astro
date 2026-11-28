@@ -94,29 +94,6 @@ const rating = ratings.reduce((sum, [avg, r]) => sum + avg * r, 0) / responses;
     </div>
   </Room>
 
-  {
-    recent.length > 0 && (
-      <Room tone="olive">
-        <div class="center section-head">
-          <h2>{h.pastTitle}</h2>
-          <p>{h.pastBody}</p>
-        </div>
-        <div class="past-grid">
-          {recent.map((e) => (
-            <PastCard event={e} lang={lang} compact />
-          ))}
-        </div>
-        <p class="center more">
-          <a class="btn btn--quiet" href={`${href('events', lang)}#all`}>
-            {h.pastCta} <Arrow />
-          </a>
-          <a class="btn btn--quiet" href={`${href('events', lang)}#trips`}>
-            {h.tripsCta} <Arrow />
-          </a>
-        </p>
-      </Room>
-    )
-  }
 
   <Room tone="rust">
     <div class="center section-head">
@@ -154,6 +131,33 @@ const rating = ratings.reduce((sum, [avg, r]) => sum + avg * r, 0) / responses;
         </div>
       )
     }
+  </Room>
+
+  {
+    recent.length > 0 && (
+      <Room tone="olive">
+        <div class="center section-head">
+          <h2>{h.pastTitle}</h2>
+          <p>{h.pastBody}</p>
+        </div>
+        <div class="past-grid">
+          {recent.map((e) => (
+            <PastCard event={e} lang={lang} compact />
+          ))}
+        </div>
+        <p class="center more">
+          <a class="btn btn--quiet" href={`${href('events', lang)}#all`}>
+            {h.pastCta} <Arrow />
+          </a>
+          <a class="btn btn--quiet" href={`${href('events', lang)}#trips`}>
+            {h.tripsCta} <Arrow />
+          </a>
+        </p>
+      </Room>
+    )
+  }
+
+  <Room tone="marigold">
     <div class="qa">
       <h2 class="center">{h.faqTitle}</h2>
       <dl>
