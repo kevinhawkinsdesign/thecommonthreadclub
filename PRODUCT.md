@@ -32,6 +32,7 @@ The Common Thread is a Barcelona supper club and events company: supper clubs, w
 - Each event is one night only with limited seats; tickets go through Luma (calendar: `https://luma.com/thecommonthread`).
 - Often there is no next event scheduled. The optional next event lives in `src/config.ts` (`nextEvent`); past events live in `src/data/past.ts`.
 - Private dinners, team socials and brand/venue collaborations are a secondary enquiry path.
+- Can Brull (masia in the Montseny) and MK Pottery Studio are sister brands; nature escapes are co-hosted there. Each runs its own calendar and ticketing, which the site links to.
 
 ## Capabilities and Constraints
 
