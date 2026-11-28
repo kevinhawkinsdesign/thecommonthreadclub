@@ -40,17 +40,18 @@ export const ratings: [number, number][] = [
 ];
 
 // Press coverage, newest first. Leave url empty if there's no link yet.
-export const press = [
+export const press: { outlet: string; title: string; url: string; logo?: string }[] = [
+  {
+    outlet: 'ELLE',
+    logo: 'press/elle.svg', // shown instead of the outlet name
+    title: "Where to celebrate New Year's Eve in Barcelona: 8 hotel restaurants for all tastes and budgets",
+    url: '', // TODO: link to the elle.com article
+  },
   {
     outlet: 'Medium',
     title: 'From UX to Underground Suppers: How Kevin Is Building Community in Barcelona, One Table at a Time',
     // Kevin Maurits, 2 September 2025
     url: 'https://medium.com/@kevinmaurits/from-ux-to-underground-suppers-how-kevin-is-building-community-in-barcelona-one-table-at-a-time-6578e56a5a21',
-  },
-  {
-    outlet: 'ELLE',
-    title: "Where to celebrate New Year's Eve in Barcelona: 8 hotel restaurants for all tastes and budgets",
-    url: '', // TODO: link to the elle.com article
   },
   {
     outlet: 'Bulevard',
