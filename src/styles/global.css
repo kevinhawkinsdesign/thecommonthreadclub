@@ -205,6 +205,16 @@ a:hover {
 .table > .runner {
   z-index: 1; /* the cloth sits over the chair seats */
 }
+@media (min-width: 1180px) {
+  /* the cloth's overhang throws a soft shadow onto the tucked-in seats */
+  .table > .runner {
+    box-shadow:
+      -1px 0 0 rgb(51 4 40 / 0.08),
+      1px 0 0 rgb(51 4 40 / 0.08),
+      -16px 0 22px -10px rgb(0 0 0 / 0.55),
+      16px 0 22px -10px rgb(0 0 0 / 0.55);
+  }
+}
 /* Chairs pulled up along both sides, where there's room for them */
 @media (min-width: 1180px) {
   .table::before,
